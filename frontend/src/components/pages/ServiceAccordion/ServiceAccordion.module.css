@@ -1,0 +1,230 @@
+.section {
+    margin-bottom: 30px;
+
+    .section_title {
+        font-weight: 600;
+    }
+
+    .accordion {
+        width: 100%;
+        list-style: none;
+        display: flex;
+        gap: 15px;
+        flex-direction: column;
+        margin-top: 20px;
+    
+        .active {
+            .icon {
+                transform: rotate(-180deg);
+                color: #fff !important;
+            }
+    
+            .top {
+                background-color: #0471ac !important;
+    
+                h4 {
+                    color: #fff;
+                }
+            }
+
+            .content_grid {
+                grid-template-rows: 1fr !important;
+            }
+        }
+    
+        .item {
+            overflow: hidden;
+            box-shadow: 0 0 5px #aaa;
+            border-radius: 3px;
+            transition: box-shadow 0.3s;
+
+            &:hover {
+                box-shadow: 0 0 10px #aaa; 
+            }
+
+            .content_grid {
+                display: grid;
+                grid-template-rows: 0fr;
+                transition: all .3s;
+            }
+    
+            .content {
+                overflow: hidden;
+
+                ul {
+                    list-style: none;
+                    padding: 15px;
+                }
+                
+                li {
+                    padding: 5px 0;
+
+                    .original, .video, .images {
+                        font-size: 18px;
+                        padding: 5px 10px;
+
+                        .prod {
+                            color: red;
+                        }
+
+                        .download {
+                            color: blue;
+                        }
+
+                        h3 {
+                            font-weight: 500;
+                        }
+                    }
+
+                    .video {
+                        .video_scrolling {
+                            height: 630px;
+                            overflow-y: scroll;
+                            border: 3px solid #0077b6;
+                            border-radius: 10px;
+                            border-top-right-radius: 0;
+                            border-bottom-right-radius: 0;
+
+                            .video_content {
+                                display: block;
+                                margin: auto;
+                                width: 351px;
+                                height: 624px;
+                                padding: 10px;
+                            }
+                        }
+                    }
+
+                    .images {
+                        span {
+                            display: block;
+                        }
+                    }
+
+                    a {
+                        padding: 5px;
+                    }
+
+                    .feedback {
+                        padding: 5px 10px;
+
+                        h3, h4 {
+                            font-weight: 500;
+                        }
+
+                        .feedback_btns {
+                            display: flex;
+                            gap: 20px;
+                        }
+
+                        .like, .dislike, .send_btn {
+                            display: flex;
+                            font-weight: 600;
+                            font-size: 14px;
+                            padding: 12px 30px;
+                            background-color: #fff;
+                            border-radius: 5px;
+                            align-items: center;
+                            justify-content: space-between;
+                            transition: all .3s ease-in-out;
+                            cursor: pointer;
+                        }
+
+                        .like {
+                            color: #07951a;
+                            border: 2px solid #07951a;
+                        }
+                        
+                        .dislike {
+                            color: #d22923;
+                            border: 2px solid #d22923;
+                            background-color: #fff;
+                        }
+
+                        .send_btn {
+                            color: #1574a2;
+                            border: 2px solid #1574a2;
+                        }
+                        
+                        .like:hover {
+                            background-color: #07951a;
+                            color: #fff;
+                        }
+                        
+                        .dislike:hover {
+                            background-color: #d22923;
+                            color: #fff;
+                        }
+
+                        .send_btn:hover {
+                            background-color: #1574a2;
+                            color: #fff;
+                        }
+
+                        textarea {
+                            resize: none;
+                            width: 50%;
+                            height: 250px;
+                            margin: 20px 0;
+                            outline: none;
+                            font-size: 16px;
+                            padding: 10px;
+                            border-radius: 5px;
+                            border: 2px solid #333;
+                            font-family: "Montserrat", sans-serif;
+                        }
+
+                        select {
+                            padding: 10px 15px;
+                            outline: none;
+                            border: 2px solid #333;
+                            border-radius: 5px;
+                            font-size: 16px;
+                        }
+
+                        .success {
+                            color: green;
+                            font-weight: 500;
+                            margin-bottom: 20px;
+                        }
+                    }
+                }
+            }
+    
+            .icon {
+                font-size: 18px;
+                color: #1574a2;
+                transition: all .3s;
+            }
+    
+            .top {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 15px;
+                cursor: pointer;
+                background-color: #fff;
+                transition: background-color .3s;
+                height: 50px;
+                
+                &:hover {
+                    background-color: #1574a2;
+    
+                    h4 {
+                        color: #fff;
+                    }
+    
+                    .icon {
+                        color: #fff;
+                    }
+                }
+    
+                h4 {
+                    font-weight: 500;
+                    transition: all .3s;
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+}

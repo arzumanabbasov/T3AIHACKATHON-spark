@@ -1,0 +1,38 @@
+[
+    {
+        "interaction_id": 67297,
+        "user_id": "17b52548-96fa-4531-9e35-72f1d957244e",
+        "post_id": 18,
+        "timestamp": "2024-09-06 15:36:45",
+        "rating": "dislike",
+        "feedback": "content",
+        "feedback_text": "Video, ve seslendirme guzel, ancak konu cok basit",
+        "session_duration": "7 san",
+        "is_mobile": false,
+        "browser": "Chromium"
+    },
+    {
+        "interaction_id": 30307,
+        "user_id": "a74c2216-6874-4601-9623-8a6bceef38b6",
+        "post_id": 18,
+        "timestamp": null,
+        "rating": "dislike",
+        "feedback": "audio",
+        "feedback_text": "Konu guzel, ancak seslendirme cok kotu",
+        "session_duration": "45",
+        "is_mobile": false,
+        "browser": "Chromium"
+    },
+    {
+        "interaction_id": 71462,
+        "user_id": "a992b0eb-92ba-4c6b-982b-4357880065de",
+        "post_id": 18,
+        "timestamp": null,
+        "rating": "dislike",
+        "feedback": "other",
+        "feedback_text": "Test sorun",
+        "session_duration": "50",
+        "is_mobile": false,
+        "browser": "Chromium"
+    }
+]

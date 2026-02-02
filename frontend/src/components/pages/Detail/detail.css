@@ -1,0 +1,39 @@
+.dt-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.dt-row {
+    margin: 40px 0 80px 0;
+}
+
+.dt-div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dt-content {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.dt-content > h2 {
+    color: #d22923;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+.dt-content > p {
+    font-size: 15px;
+    font-weight: 400;
+    color: #000;
+}
+
+.dt-iframe {
+    width: 100%;
+    height: 600px;
+    box-shadow: 4px 7px 11px -1px rgba(0,0,0,0.75);
+}
+

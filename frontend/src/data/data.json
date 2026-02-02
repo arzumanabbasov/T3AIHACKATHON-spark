@@ -1,0 +1,211 @@
+[
+    {
+        "name": "history",
+        "title": "Tarih", 
+        "heading": "Tarihle ilgili konular",
+        "imgLink": "/assets/img/sbj1.jpg", 
+        "topics": [
+            { 
+                "id": 1,
+                "title": "17. Yüzyıl Çarklı Tüfek",
+                "imgLink": "/assets/img/hst1.png",
+                "text": "17. Yüzyıl Çarklı Tüfek, erken modern dönemde silahların yapısını değiştiren devrim niteliğinde bir ateşli silahtı. Ateşleme için yayla çalışan bir çarkın kullanılmasıyla, seleflerini geride bırakarak açık alev olmadan güvenilirlik sundu. Asiller tarafından arzulanan bu zarif tasarım, prestiji simgeliyordu. Daha sonraki yenilikler tarafından geride bırakılmış olsa da, 17. Yüzyıl Çarklı Tüfek, ateşli silah teknolojisindeki önemli bir dönemin kanıtı olarak kalmaktadır.",
+                "frameLink": "<iframe width='100%' height='100%' title='17th century Wheellock Pistol [Animated]' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/9c22acda8460441b8b9e11a14981cc86/embed?autostart=1'></iframe width='100%' height='100%'>" 
+            },
+            { 
+                "id": 2,
+                "title": "Ramesses'in Dev Büstü",
+                "imgLink": "/assets/img/hst2.png",
+                "text": "Ramesses'in Dev Büstü, antik Mısır'dan kalma etkileyici bir anıttır ve Firavun Ramesses II'nin (MÖ 1279–1213) hüküm sürdüğü dönemin görkemini yansıtır. Özenle oyulmuş bu devasa heykel, firavunun ihtişamını ve otoritesini gözler önüne serer. Orijinalde anıtsal tapınaklarda bulunan bu dev büst, Ramesses Büyük'ün ilahi gücünü ve kalıcı mirasını simgelemektedir ve Mısır'ın en ünlü hükümdarlarından birinin sanatsal ve kültürel başarılarını gözler önüne sermektedir.",
+                "frameLink": "<iframe width='100%' height='100%' title='Colossal bust of Ramesses II v2.0' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/71355c314b2740e38f4329f658a50917/embed?autostart=1&ui_infos=0'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Yunan Seramiği",
+                "imgLink": "/assets/img/hst3.png",
+                "text": "Yunan seramiği, antik Yunan sanatının önemli bir simgesidir ve Geometrik dönemden (yaklaşık MÖ 900) Hellenistik çağa kadar gelişmiştir. Mükemmel zanaatkârlığı ve anlatımlı tasvirleriyle dikkat çeken bu kaplar, hem pratik hem de törensel amaçlara hizmet etmiştir. Amphoralar malları saklamada, kylixler şenliklerde, lekythoi ise cenaze törenlerinde kullanılmıştır. Siyah figür ve kırmızı figür teknikleri, mitoloji, günlük yaşam ve atletizm sahnelerini canlandırmıştır. Bu kalıcı eserler, Yunan sanatının gücünü gözler önüne sererek, onların kültürlerine, inançlarına ve sanatsal evrimlerine dair paha biçilmez bilgiler sunmaktadır.",
+                "frameLink": "<iframe width='100%' height='100%' title='Greek Pottery' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/2d8f4a8c1a31483ea1ebf0a4e8567847/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 4,
+                "title": "Birinci Dünya Savaşı Mark V Tank V2",
+                "imgLink": "/assets/img/hst4.png",
+                "text": "Birinci Dünya Savaşı Mark V Tank V2, Büyük Savaş sırasında mekanize savaşın ikonik bir sembolü olarak kabul edilir. 1917'de tanıtılan bu İngiliz tankı, kendine özgü romboid şekli ve hem 6 librelik deniz topunu hem de makineli tüfekleri barındıran döner kulesiyle tasarımda ileriye doğru büyük bir adım attı. Mark V, Batı Cephesi'nde önemli bir rol oynadı ve siperleri ve dikenli tel engellerini aşmayı başardı. Bu yenilik, sonraki tank gelişimlerini etkileyerek, 20. yüzyıldaki zırhlı savaşların evrimine silinmez bir iz bıraktı.",
+                "frameLink": "<iframe width='100%' height='100%' title='World War 1 Mark V Tank V2' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/79445322305546fd9a9224473e3df47a/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    },
+    {
+        "name": "chemistry",
+        "title": "Kimya",
+        "heading": "Kimyayla ilgili konular",
+        "imgLink": "/assets/img/sbj2.jpg",
+        "topics": [
+            { 
+                "id": 1,
+                "title": "Glikoz Molekülü",
+                "imgLink": "/assets/img/chems1.png",
+                "text": "Glikoz, hücresel enerji süreçlerinde önemli bir karbonhidrat olarak hayati bir rol oynar. Birbiriyle bağlı karbon, hidrojen ve oksijen atomlarından oluşan karmaşık yapısı, temel biyolojik işlevlere katkıda bulunur. Glikoz, hücresel aktiviteleri destekleyen birincil enerji kaynağı olarak yaşamın sürdürülebilmesi için gereken metabolik süreçlerde önemli bir rol oynar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Glucose Molecule' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/2b4c96af7c0c41debf1bd654c1103a00/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 2,
+                "title": "Oksijen Yapısı",
+                "imgLink": "/assets/img/chems2.png",
+                "text": "Oksijen, O kimyasal sembolüyle temsil edilen hayati bir elementtir ve O₂ olarak bilinen diatomik bir molekül halinde bulunur. Bu yapı, iki oksijen atomunun bir çift bağ ile birbirine bağlanmasını ifade eder. O₂ molekülü, yaşamın devamı için gerekli olan solunum sürecinde kritik bir rol oynar ve aynı zamanda kimyasal reaksiyonlarda geniş bir kullanım alanı bulur.",
+                "frameLink": "<iframe width='100%' height='100%' title='Elias Atom' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/eb630f82bc32492cba13ff18e3e2198e/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Su (H₂O) Yapısı",
+                "imgLink": "/assets/img/chems3.png",
+                "text": "Su, H₂O kimyasal formülü ile bilinen ve yaşam için vazgeçilmez olan bir bileşiktir. Moleküler yapısında, iki hidrojen atomu bir oksijen atomuna kovalent bağ ile bağlanmıştır. Oksijen atomu, hidrojen atomları ile iki sigma bağı oluşturarak suyun eğik veya V şeklindeki moleküler geometrisini meydana getirir. Bu özel düzenleme, suyun yüksek yüzey gerilimi, kohezyon ve termal stabilite gibi benzersiz özelliklerini sağlar.",
+                "frameLink": "<iframe width='100%' height='100%' title='H2O' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/92348536da73455f86493653e2376a2e/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 4,
+                "title": "Moleküler Yapı",
+                "imgLink": "/assets/img/chems4.png",
+                "text": "Moleküler yapı, bir moleküldeki atomların düzenlenmesini tanımlar ve bir maddenin kimyasal ve fiziksel özelliklerini belirler. Kovalent bağlar tarafından yönlendirilen moleküller, reaktiviteyi anlamak için hayati olan çeşitli şekiller sergiler. Örneğin, metanda (CH₄) tetrahedral düzenleme, özelliklerini belirler. Moleküler yapıları analiz etmek, kimya, biyoloji ve malzeme biliminde işlevsellik açısından önemli bir rol oynar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Atomo de Hidrogeno-3 (Tritio)' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/a7d25aa199c64b32830c576673a7d5fb/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    },
+    {
+        "name": "physics",
+        "title": "Fizik",
+        "heading": "Fizikle ilgili konular",
+        "imgLink": "/assets/img/sbj3.jpg",
+        "topics": [
+            { 
+                "id": 1,
+                "title": "Sağ El Kuralı",
+                "imgLink": "/assets/img/pyhsc1.png",
+                "text": "Sağ El Kuralı, fizikte vektörlerin yönünü belirlemede sistematik bir yöntem sunar. Baş parmak birinci vektörün yönünü, işaret parmağı ikinci vektörün yönünü gösterdiğinde, baş parmak ile işaret parmağının oluşturduğu dik açı, ortaya çıkan vektörün yönünü gösterir. Elektromanyetizma ve mekanikte yaygın olarak kullanılan bu kural, vektör hesaplamalarını basitleştirir ve fiziksel fenomenlerdeki uzamsal ilişkileri anlamayı kolaylaştırır.",
+                "frameLink": "<iframe width='100%' height='100%' title='Sirgvoolu magnetvälja suuna määramine' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/fc4dac92f4344db188c37bc65a125288/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 2,
+                "title": "Atom, Çekirdek ve Kuarklar",
+                "imgLink": "/assets/img/pyhsc2.png",
+                "text": "Atomlar, maddenin temel yapı taşlarıdır ve çekirdek etrafında dönen elektronlar tarafından çevrelenmişlerdir. Çekirdek, proton ve nötronlardan oluşur ve atomun kütlesinin neredeyse tamamını barındırır. Protonlar ve nötronlar ise kuark adı verilen daha küçük parçacıklardan meydana gelir. Kuarklar, güçlü nükleer kuvvetlere maruz kalan temel parçacıklardır. Atomların, çekirdeklerin ve kuarkların yapısını anlamak, maddenin doğasını kavramak için hayati önem taşır ve parçacık fiziğinin temelini oluşturur.",
+                "frameLink": "<iframe width='100%' height='100%' title='Atom, Nucleus and Quarks' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/759e351d5444415292de7752a8074a82/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Elektrik Devresi",
+                "imgLink": "/assets/img/pyhsc3.png",
+                "text": "Bir elektrik devresi, elektrik akımının akışını sağlayan kapalı bir döngüdür. Dirençler, kapasitörler ve indüktörler gibi bileşenlerden oluşan bir devre, elektronların kontrollü hareketine olanak tanır. Piller veya jeneratörler gibi güç kaynakları, bu akışı sağlamak için elektromotor kuvveti sağlar. Devre teorisinin temel yasaları, Ohm Yasası ve Kirchhoff Yasaları, devrelerdeki akım ve gerilim davranışlarını yönetir.",
+                "frameLink": "<iframe width='100%' height='100%' title='Electric Circuit' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/9accb2c5dedd423f96877493767c2309/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 4,
+                "title": "Coulomb Kuvveti",
+                "imgLink": "/assets/img/pyhsc4.png",
+                "text": "Coulomb Kuvveti, elektrik yüklü parçacıklar arasında etki eden bir kuvvettir. Bu kuvvetin büyüklüğü, yüklerin büyüklüğü ile doğru, aralarındaki mesafenin karesi ile ters orantılıdır. Coulomb Yasası, bu kuvvetin büyüklüğünü tanımlar ve elektriksel etkileşimlerin temel yasalarından biridir. Elektrik alanlarının ve potansiyel enerjilerin hesaplanmasında kullanılan bu yasa, elektrik yükleri arasındaki etkileşimlerin anlaşılmasında kilit bir rol oynar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Moving coil galvanometer physics' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/445413d65bd34d3f8b94f5a3b4681ed7/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    },
+    {
+        "name": "biology",
+        "title": "Bioloji", 
+        "heading": "Biyolojiyle ilgili konular",
+        "imgLink": "/assets/img/sbj4.jpg", 
+        "topics": [
+            { 
+                "id": 1,
+                "title": "Bakteriyel Hücre Yapısı",
+                "imgLink": "/assets/img/bio1.png",
+                "text": "Bakteriyel hücreler, bakteriyel organizmaların temel birimleridir ve basit ama etkili bir yapıya sahiptir. Eukaryotik hücrelerin aksine, zarla çevrili bir çekirdekleri yoktur. Bunun yerine, genetik materyal, tekil bir dairesel DNA molekülü, nukleoid bölgesinde bulunur. Hücrenin etrafını saran sert bir hücre duvarı yapısal destek sağlar, hücre zarı ise madde alışverişini düzenler. Flagella ve pili gibi ek appendajlar hareketlilik ve yapışma konusunda yardımcı olur. İntrasellüler olarak, ribozomlar protein sentezini kolaylaştırır. Bu basit ama işlevsel yapı, bakterilerin çeşitli ortamlarda hayatta kalmasını sağlar ve biyolojik süreçlerdeki önemini gösterir.",
+                "frameLink": "<iframe width='100%' height='100%' title='Bacterial Cell Structure' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/42439edc90cd4d87b8ae322a4dcee8de/embed?autostart=1&ui_infos=0'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 2,
+                "title": "Kulak Kesiti",
+                "imgLink": "/assets/img/bio2.png",
+                "text": "Kulağın kesit görüntüsü, işitme ve denge sağlama açısından kritik bir yapıyı ortaya koyar. Dış kulak, ses dalgalarını pinna aracılığıyla toplar ve kulak kanalına yönlendirir. Dış kulaktan eardrum ile ayrılan orta kulakta, titreşimleri iç kulağa ileten ve büyüten ossiküller (malleus, incus ve stapes) bulunur. İç kulak, temporal kemikte gömülü olarak bulunur ve işitme için koklea ile dengeyi sağlayan vestibüler sistemi içerir. Bu karmaşık düzen, kulağın ses algısı ve mekansal yönelimdeki çok yönlü rolünü vurgular.",
+                "frameLink": "<iframe width='100%' height='100%' title='Ear Cross-Section' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/4f5438fc9337454587ec4a2c30c8c42f/embed?autostart=1&ui_infos=0'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Kromozom Yapısı",
+                "imgLink": "/assets/img/bio3.png",
+                "text": "Kromozomlar, hücresel genetik materyalin temel bileşenleridir ve belirgin bir yapıya sahiptir. DNA ve proteinlerden oluşan kromozomlar, hücre bölünmesi sırasında X şeklini alır. Merkezi bir bölge olan sentromer, kromozomu iki kola böler. Telomerler, uçlarda bulunan koruyucu kapaklar, bozulmayı önler. DNA, histon proteinlerinin etrafına sarılır ve nukleozomlar oluşturur, bu da helikal bir yapı oluşturur. Bu sarmal, genetik bilginin verimli bir şekilde depolanmasını ve iletilmesini sağlar. Kromozom yapısının karmaşıklığı, organizmanın genetik kodunun bir deposu olarak rolünü, gelişimini, işlevini ve kalıtımı etkileyen önemli bir unsurdur.",
+                "frameLink": "<iframe width='100%' height='100%' title='Chromosome Structure' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/cc33bb1ebe6141b08d0d06f1bbebc2b7/embed?autostart=1&ui_infos=0'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 4,
+                "title": "Biyoloji Mantar Hücresi",
+                "imgLink": "/assets/img/bio4.png",
+                "text": "Mantar hücreleri, mantarların temel birimleridir ve onları bitki ve hayvan hücrelerinden ayıran belirgin yapılar sergiler. Bir mantar hücresi genellikle yapısal destek sağlayan sert bir hücre duvarı ile çevrilidir. Bitki hücrelerinden farklı olarak, mantar hücreleri kloroplastlara sahip değildir, ancak vaküoller ve mitokondriler gibi benzersiz organeller içerebilir. Mantarlar genellikle, miselyum oluşturan ipliksi yapılar olan hiflerden oluşur. Mantar hücreleri, besin emilimi ve organik madde parçalanması gibi ekosistemlerin dengesi ve çeşitliliği için kritik rolleri oynar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Biology Fungal Cell' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/65050be3ee2e4ad7872e72c2fcd385ec/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    },
+    {
+        "name": "geography",
+        "title": "Coğrafya", 
+        "heading": "Coğrafyayla ilgili konular",
+        "imgLink": "/assets/img/sbj5.jpg", 
+        "topics": [
+            { 
+                "id": 1,
+                "title": "Su Kütleleri",
+                "imgLink": "/assets/img/geo1.png",
+                "text": "Su kütleleri, Dünya'nın hidrolik sistemine katkıda bulunan çeşitli su ortamlarını kapsar. Okyanuslar, tuzlu suyun en büyük kütleleri olup gezegenin yüzeyinin yaklaşık %71'ini kaplar. Denizin, okyanuslara bağlı olan daha küçük tuzlu su alanlarıdır. Göller ve havuzlar tatlı su kütleleridir; göller daha büyük ve daha derindir. Nehirler ve dereler, suyu manzaralar boyunca taşıyan akıntılardır. Ayrıca, buzullar ve buzul kapakları büyük miktarda donmuş su depolar. Su kütleleri, yaşamı sürdürme ve iklimi etkileme açısından hayati öneme sahip olup, biyoçeşitliliği teşvik eder, ekosistemleri destekler ve Dünya'nın birbirine bağlı su döngüsünde önemli bir rol oynar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Bodies of Water' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/b2958ae9786c4730b8370e4f9daa26e9/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 2,
+                "title": "Dünya Çekirdeği",
+                "imgLink": "/assets/img/geo2.png",
+                "text": "Dünya'nın çekirdeği, dinamik ve erişilemez bir bölgedir ve iki ana katmandan oluşur: dış çekirdek ve iç çekirdek. Dış çekirdek, esas olarak sıvı demir ve nikelden oluşur ve Dünya'nın manyetik alanını geodinamo süreci aracılığıyla üretir. Dış çekirdeğin altında, büyük bir basınca maruz kalan katı bir demir ve nikel alaşımından oluşan iç çekirdek bulunur. Binlerce dereceye kadar çıkan aşırı sıcaklıklara rağmen, iç çekirdek yoğun basınç nedeniyle katı kalır. Dünya'nın çekirdeğini anlamak, gezegenin manyetik alanı, jeolojik süreçler ve genel iç dinamikleri hakkında bilgiler sağlar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Earth Core' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/44c547c28fbf46f4ab430bf1398f5fdb/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Doğal Kayalar ve Mineraller",
+                "imgLink": "/assets/img/geo3.png",
+                "text": "Doğal kayalar ve mineraller, Dünya'nın kabuğunu oluşturan ve çeşitli jeolojik süreçlerde önemli rol oynayan unsurlardır. Mineraller, belirli kimyasal bileşim ve kristal yapıya sahip doğal olarak oluşan maddelerdir; örneğin, kuvars, feldispat ve mika gibi mineraller yaygındır. Kayalar ise, minerallerin veya minerallerin birleşiminden oluşan doğal oluşumlardır ve magmatik, tortul ve metamorfik olmak üzere üç ana kategoriye ayrılır. Bu kayalar ve mineraller, yapısal inşaatlardan, teknolojik uygulamalardan ve ekonomik kaynaklardan, doğal güzelliklere kadar geniş bir uygulama yelpazesi sunar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Monte Kanaga, Islas Aleutianas, Alaska' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/2dfaff3af78a46af97bb681ff3e5472a/embed?autostart=1&ui_infos=0'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 4,
+                "title": "Kıtalar",
+                "imgLink": "/assets/img/geo4.png",
+                "text": "Kıtalar, Dünya'nın kara yüzeyini oluşturan büyük doğal bölgeler olup, yedi ana kıtaya ayrılır: Afrika, Antarktika, Asya, Avrupa, Kuzey Amerika, Güney Amerika ve Avustralya. Her kıta, kendine özgü coğrafi, kültürel ve iklimsel özelliklere sahiptir. Kıtalar, farklı iklimler, doğal kaynaklar ve ekosistemler sunar; bu da onları Dünya'nın biyolojik çeşitliliğinin ve kültürel mirasının merkezleri yapar. Ayrıca, kıtaların coğrafi dağılımı, tarihsel süreçlerde göç hareketleri ve sosyal dinamikler üzerinde etkili olmuştur.",
+                "frameLink": "<iframe width='100%' height='100%' title='Layers of Soil' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/83bbff61fcd84cf99eac02dfabc06d36/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    },
+    {
+        "name": "math",
+        "title": "Matematik",
+        "heading": "Matematikle ilgili konular",
+        "imgLink": "/assets/img/sbj6.jpg",
+        "topics": [
+            { 
+                "id": 1,
+                "title": "3D Modelleme",
+                "imgLink": "/assets/img/math1.png",
+                "text": "3D modelleme, nesnelerin veya sahnelerin üç boyutlu temsillerini oluşturan dijital bir tekniktir. Sanatçılar ve tasarımcılar, sanal modeller oluşturmak için özel yazılımlar kullanır, şekilleri, dokuları ve detayları tanımlarlar. Bu modeller, mimari yapılarından video oyunları veya animasyonlar için karakterlere kadar geniş bir yelpazeye sahip olabilir. Süreç, bir 3D ağ oluşturmak için köşe noktalarını, kenarları ve yüzleri manipüle etmeyi içerir. 3D modelleme, animasyon, oyun, mimari ve üretim dahil çeşitli endüstrilerde uygulama bulur ve karmaşık tasarımları sanal bir ortamda görselleştirmek ve prototipini oluşturmak için güçlü bir araç sunar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Math' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/ce0a98329a144832ab00c849a1d7bd9d/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 2,
+                "title": "Matematiğin Temelleri",
+                "imgLink": "/assets/img/math2.png",
+                "text": "Matematik, desenlerin ve yapıların evrensel dili olarak birkaç temel konsepti kapsar. Aritmetik, toplama, çıkarma, çarpma ve bölme gibi temel işlemlerle ilgilenir. Cebir, denklemleri çözmeyi ve değişkenleri anlamayı içerir. Geometri, şekiller, boyutlar ve mekansal ilişkileri inceler. Trigonometri, açılar ve üçgenlerdeki ilişkileri ele alır. Kalkülüs, değişim ve birikim oranlarını inceler. İstatistik, verileri ve olasılığı analiz eder. Bu temel unsurlar, problem çözme, eleştirel düşünme ve dünyanın niceliksel yönlerini anlama için bir araç seti sunar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Math Symbols' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/c3343847fd4949029c30d61e39e3eb2a/embed?autostart=1'></iframe width='100%' height='100%'>"
+            },
+            { 
+                "id": 3,
+                "title": "Küreye Giriş",
+                "imgLink": "/assets/img/math3.png",
+                "text": "Bir küre, mükemmel bir şekilde simetrik üç boyutlu bir nesnedir. Yüzeyindeki tüm noktalar merkezinden eşit uzaklıktadır ve pürüzsüz, yuvarlak bir şekle sahiptir. Küreler doğada ve tasarımda sıklıkla karşılaşılır, örneğin gezegenler ve bazı insan yapımı yapılar gibi. Kürelerin uniform geometri ve özellikleri, geometrinin temel bir konsepti ve fizik, astronomi ve bilgisayar grafikleri gibi çeşitli alanlarda çok yönlü bir şekil yapar.",
+                "frameLink": "<iframe width='100%' height='100%' title='Math Model' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/40cdea6f871640938e3367624b94f498/embed?autostart=1'></iframe width='100%' height='100%'>"
+            }
+        ]
+    }    
+]

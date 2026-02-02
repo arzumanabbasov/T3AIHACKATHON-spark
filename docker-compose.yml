@@ -1,0 +1,57 @@
+version: "3.8"
+
+volumes:
+  teknofest_spark_data: {}
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    env_file:
+      - ./.envs/frontend/.env
+    ports:
+      - "5173:5173"
+    environment:
+      - NODE_ENV=development
+    command: npm run dev
+
+  redis:
+    image: redis:latest
+    container_name: teknofest_spark_redis
+    ports:
+      - "6379:6379"
+
+  postgres:
+    image: postgres:14-bullseye
+    container_name: teknofest_spark_postgres
+    volumes:
+      - teknofest_spark_data:/var/lib/postgresql/data/
+    env_file:
+      - ./.envs/postgres/.env
+    ports:
+      - "5432:5432"
+
+  django: &django
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: teknofest_spark_django:0.1.0
+    container_name: teknofest_spark_django
+    platform: linux/x86_64
+    depends_on:
+      - postgres
+      - celery
+    env_file:
+      - ./.envs/backend/.env
+    ports:
+      - "8000:8000"
+    command: /start.sh
+
+  celery:
+    <<: *django
+    container_name: teknofest_spark_celery
+    ports: []
+    command: celery -A config worker -l info --pool=solo
+    depends_on:
+      - redis

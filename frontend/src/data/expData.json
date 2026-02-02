@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "doubleSlit",
+        "title": "Çift Yarık",
+        "text": "Çift yarık deneyi, kuantum mekaniğinin temel taşlarından biridir ve parçacıkların ilginç çift doğasını araştırır. Gözlemlenmediğinde, elektronlar gibi parçacıklar dalga benzeri davranışlar sergiler ve iki yarık içeren bir ekranda girişim deseni oluşturur. Ancak gözlemlendiğinde, parçacıklar bireysel varlıklar gibi davranarak belirgin bir desen üretir. Bu fenomen, gerçeklik anlayışımızı zorlar ve gözlemin altatomik parçacıkların temel doğasıyla olan gizemli etkileşimini vurgular. Deney, kuantum dünyasını yöneten esrarengiz ilkeleri vurgular ve kavrayış sınırlarımızı zorlar.",
+        "imageLink": "/assets/img/exp2.png",
+        "frameLink": "<iframe width='100%' height='100%' title='Double Slit Experiment' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/d446bcc339a74b21a00afb30b7ea2d64/embed?autostart=1'> </iframe width='100%' height='100%'>"
+    },
+    {
+        "id": 2,
+        "name": "wimshurstMachine",
+        "title": "Wimshurst Makinesi",
+        "text": "Wimshurst makinesi, iki karşı-rotasyon yapan disk kullanarak yüksek voltajlar üreten bir elektrostatik jeneratördür. 1883 yılında İngiliz mühendis James Wimshurst tarafından geliştirilen makine, adını mucidinin isminden alır. Wimshurst makinesi, yüksek enerjili parçacık hızlandırıcıları ve nükleer fizik deneylerinde kullanılan modern Van de Graaff jeneratörlerinin öncüsüdür.",
+        "imageLink": "/assets/img/exp4.png",
+        "frameLink": "<iframe width='100%' height='100%' title='Wimshurst Machine Experiment' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/0dcacfb88c21438284eff4c5571cdf75/embed?autostart=1'> </iframe width='100%' height='100%'>"
+    },
+    {
+        "id": 3,
+        "name": "archimedesLaw",
+        "title": "Arşimet'in Kanunu",
+        "text": "Arşimet'in ilkesi, bir sıvıya tamamen veya kısmen batırılmış bir cisme uygulanan yukarı doğru kaldırma kuvvetinin, cismin yer değiştirdiği sıvının ağırlığına eşit olduğunu belirtir. Arşimet'in ilkesi, akışkanlar mekaniği için temel bir fizik kanunudur ve Arşimet tarafından formüle edilmiştir.",
+        "imageLink": "/assets/img/exp1.png",
+        "frameLink": "<iframe width='100%' height='100%' title='Archimedes' Law - The gold crown' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/dcdfc5c00ee449dcae818d502e232083/embed?autostart=1'> </iframe width='100%' height='100%'>"
+    },
+    {
+        "id": 4,
+        "name": "rutherfordGeigerMarsden",
+        "title": "Rutherford-Geiger-Marsden",
+        "text": "Geiger-Marsden deneyleri (aynı zamanda Rutherford altın folyo deneyleri olarak da bilinir), bilim insanlarının her atomun pozitif yük ve çoğunlukla kütlesinin yoğunlaştığı bir çekirdek içerdiğini keşfettiği dönüm noktası niteliğindeki bir deneyler serisidir. Bir alfa parçacık demetinin ince bir metal folyo ile çarpıştığında nasıl dağıldığını ölçerek bunu saptadılar. Deneyler, 1908 ile 1913 yılları arasında Hans Geiger ve Ernest Marsden tarafından, Ernest Rutherford'un gözetiminde Manchester Üniversitesi Fizik Laboratuvarlarında gerçekleştirilmiştir.",
+        "imageLink": "/assets/img/exp3.png",
+        "frameLink": "<iframe width='100%' height='100%' title='Rutherford Geiger- Marsden Experiment' frameborder='0' allowfullscreen mozallowfullscreen='true' webkitallowfullscreen='true' allow='autoplay; fullscreen; xr-spatial-tracking' xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src='https://sketchfab.com/models/561a0cfeba054ef093aa7342d5930d8e/embed?autostart=1'> </iframe width='100%' height='100%'>"
+    }
+]

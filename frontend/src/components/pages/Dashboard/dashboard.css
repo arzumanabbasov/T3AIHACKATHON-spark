@@ -1,0 +1,135 @@
+.dashboard-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.dashboard {
+    max-width: 600px;
+    border: 3px solid #0471ac;
+    margin: auto;
+    border-radius: 5px;
+    margin-bottom: 200px;
+    overflow: hidden;
+    margin-bottom: 40px
+}
+
+.dashboard-upper {
+    background-color: #0471ac;
+    padding: 10px;
+}
+
+.dashboard-upper > h3 {
+    color: white;
+    margin: 0 !important;
+    text-align: center;
+    font-size: 24px;
+}
+
+.dashboard-info {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.dashboard-info > img {
+    width: 180px;
+    border-radius: 5px;
+    border: 1px solid #0471ac;
+}
+
+.text-info {
+    font-size: 18px;
+}
+
+.text-info > p:first-child {
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.text-info span {
+    color: #0471ac;
+    font-weight: 600;
+}
+
+.dashboard-lessons {
+    width: 100%;
+    padding: 0 20px;
+    margin-bottom: 50px;
+}
+
+.lessons > h2 {
+    margin-bottom: 35px;
+    font-size: 30px !important;
+}
+
+.lessons > div {
+    display: flex;
+    flex-direction: row;
+    gap: 20px
+}
+
+.lesson {
+    width: 25%;
+    cursor: pointer;    
+    border-radius: 10px;
+    padding: 25px;
+    font-size: 18px;
+    box-shadow: 0 0 3px #333;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lesson-heading {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.lesson-heading > i {
+    font-size: 28px;
+}
+
+.lesson-heading > h3 {
+    color: #4d4c4c;
+    margin: 0 !important;
+    font-weight: 500;
+}
+
+.lesson-score {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 500;
+    margin: 20px 0 10px 0;
+    color: #3d3d3d;
+}
+
+.lesson-chart {
+    margin: auto;
+}
+
+.lesson-last-date {
+    margin-top: 30px;
+    font-size: 16px;
+    color: #434343;
+    text-align: center;
+}
+
+.lesson:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 8px #00000033;
+}
+
+.back-button {
+    width: 100px;
+    border-radius: 5px;
+    padding: 12px 20px;
+    border: 0;
+    margin-bottom: 60px;
+    font-size: 18px;
+    background-color: #1574a2;
+    color: #fff;
+    cursor: pointer;
+}

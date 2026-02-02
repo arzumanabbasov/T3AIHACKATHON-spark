@@ -1,0 +1,126 @@
+.teacher-section {
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 30px;
+    user-select: none;
+}
+
+.teacher-form {
+    width: 40%;
+    margin: auto;
+}
+
+.form-title, .form-input-div {
+    margin-bottom: 20px;
+}
+
+.form-input-div label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.drag-drop-text {
+    user-select: none;
+}
+
+.dropzone {
+    width: 100%;
+    border: 3px dotted #666565;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.dropzone > p {
+    text-align: center;
+}
+
+.form-input-div input, .dropdown-header {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid #666565;
+    font-size: 16px;
+}
+
+.dropdown {
+    position: relative;
+    width: 100%;
+}
+  
+.dropdown-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+  
+.dropdown-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    border: 1px solid #666565;
+    border-radius: 5px;
+    border-top: none;
+    background-color: #fff;
+    z-index: 1000;
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+  
+.dropdown-options.open {
+    opacity: 1;
+    max-height: 250px; 
+}
+
+.dropdown-option {
+    padding: 10px;
+    cursor: pointer;
+}
+  
+.dropdown-option:hover {
+    background-color: #f0f0f0;
+}
+
+.arrow {
+    margin-left: 10px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.arrow.open {
+    transform: rotate(180deg);
+}
+
+.selected-file, .error, .okay {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.error {
+    color: red;
+}
+
+.selected-file {
+    color: #0471ac;
+}
+
+.submit-button {
+    width: 100%;
+    border-radius: 5px;
+    padding: 12px 20px;
+    border: 0;
+    margin-bottom: 60px;
+    font-size: 18px;
+    background-color: #1574a2;
+    color: #fff;
+    cursor: pointer;
+}
+
+.okay {
+    color: green;
+}
